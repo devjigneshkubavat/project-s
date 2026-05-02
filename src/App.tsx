@@ -1,7 +1,3 @@
-/**
- * @format
- */
-
 import {
   DarkTheme,
   DefaultTheme,
